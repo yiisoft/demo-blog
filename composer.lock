@@ -5269,32 +5269,32 @@
         },
         {
             "name": "yiisoft/rbac-php",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/rbac-php.git",
-                "reference": "30c8aec3e609c5e156efe267fffc98f32f46c977"
+                "reference": "67759678ba51024ecacfe967ae90fb05b129f995"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/rbac-php/zipball/30c8aec3e609c5e156efe267fffc98f32f46c977",
-                "reference": "30c8aec3e609c5e156efe267fffc98f32f46c977",
+                "url": "https://api.github.com/repos/yiisoft/rbac-php/zipball/67759678ba51024ecacfe967ae90fb05b129f995",
+                "reference": "67759678ba51024ecacfe967ae90fb05b129f995",
                 "shasum": ""
             },
             "require": {
-                "php": "8.1 - 8.5",
+                "php": "8.1 - 8.6",
                 "yiisoft/rbac": "^2.1",
                 "yiisoft/var-dumper": "^1.7"
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.95.1",
-                "maglnet/composer-require-checker": "^4.7.1",
+                "infection/infection": "^0.29.8 || ^0.35.8",
+                "phpstan/phpstan": "^2.4",
                 "phpunit/phpunit": "^10.5.63",
                 "psr/clock": "^1.0",
                 "rector/rector": "^2.4.3",
-                "roave/infection-static-analysis-plugin": "^1.35",
+                "shipmonk/composer-dependency-analyser": "^1.8",
                 "spatie/phpunit-watcher": "^1.24.4",
-                "vimeo/psalm": "^5.26.1 || ^6.16.1",
                 "yiisoft/code-style": "^1.0",
                 "yiisoft/files": "^2.1.0"
             },
@@ -5333,7 +5333,7 @@
                     "type": "opencollective"
                 }
             ],
-            "time": "2026-05-14T06:23:37+00:00"
+            "time": "2026-12-16T11:54:28+00:00"
         },
         {
             "name": "yiisoft/request-body-parser",
