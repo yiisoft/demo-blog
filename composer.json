@@ -56,7 +56,7 @@
         "vlucas/phpdotenv": "^5.8.1",
         "webmozart/assert": "^2.6.0",
         "yiisoft/access": "^2.0.2",
-        "yiisoft/aliases": "^3.1.1",
+        "yiisoft/aliases": "^3.1.2",
         "yiisoft/arrays": "^3.2.2",
         "yiisoft/assets": "^5.1.2",
         "yiisoft/auth": "^3.3.2",
